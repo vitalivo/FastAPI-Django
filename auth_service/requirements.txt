@@ -10,3 +10,7 @@ confluent_kafka
 email-validator
 pytest
 httpx
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic-settings
+python-multipart
