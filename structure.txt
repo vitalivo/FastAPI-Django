@@ -1,0 +1,64 @@
+ecommerce-platform/
+│
+├── gateway/                      # API Gateway (FastAPI)
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── routers/
+│   │   └── middleware/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── auth_service/                # Аутентификация и авторизация
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── utils/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── product_service/             # Управление товарами
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── models/
+│   │   ├── routes/
+│   │   └── services/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── order_service/               # Заказы + Kafka producer
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── kafka/
+│   │   └── services/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── notification_service/        # Kafka consumer + WebSocket
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── consumer/
+│   │   └── websocket/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── analytics_service/           # Kafka consumer + OLAP
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── consumer/
+│   │   └── models/
+│   ├── Dockerfile
+│   ├── .env
+│   └── requirements.txt
+│
+├── docker-compose.yml           # Контейнеризация всех сервисов
+├── .env                         # Общие переменные окружения
+└── README.md

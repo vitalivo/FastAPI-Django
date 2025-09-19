@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+*.sqlite3
+
+# Virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# Alembic
+alembic.ini
+migrations/
+
+# Docker
+*.log
+*.pid
+*.db
+*.tar
+*.gz
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+*.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+
+# Kafka logs (если есть)
+kafka-logs/

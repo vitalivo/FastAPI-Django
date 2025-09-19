@@ -1,0 +1,18 @@
+auth_service/
+├── app/
+│   ├── main.py
+│   ├── models/
+│   │   └── user.py
+│   ├── schemas/
+│   │   └── user.py
+│   ├── routes/
+│   │   └── auth.py
+│   ├── services/
+│   │   └── auth_service.py
+│   ├── utils/
+│   │   ├── hashing.py
+│   │   └── jwt.py
+├── Dockerfile
+├── .env
+├── requirements.txt
+└── alembic/                  # миграции
